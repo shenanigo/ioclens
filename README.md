@@ -38,4 +38,4 @@ A single self-contained `index.html`. No build step, no framework, no dependenci
 
 ## Part of the Lens toolset
 
-A set of client-side security tools — [ThreatLens](https://threatlens-pied.vercel.app/) (CTI feed aggregator), IOCLens, and [SyntaxLens](https://shenanigo.github.io/syntaxlens/) (code → Word). More at [shenanigo.github.io](https://shenanigo.github.io/).
+A set of client-side security tools — [ThreatLens](https://threatlens-pied.vercel.app/) (CTI feed aggregator), IOCLens, [SyntaxLens](https://shenanigo.github.io/syntaxlens/) (code → Word), and [LogLens](https://shenanigo.github.io/loglens/) (log triage). More at [shenanigo.github.io](https://shenanigo.github.io/).
