@@ -424,8 +424,8 @@ function download(name,mime,data){
   setTimeout(()=>URL.revokeObjectURL(a.href),1000);
 }
 async function copyText(t,msg){
-  await navigator.clipboard.writeText(t);
-  flash(msg);
+  try{ await navigator.clipboard.writeText(t); flash(msg); }
+  catch(e){ flash("Clipboard blocked by the browser."); }
 }
 function flash(msg){
   const h=document.getElementById("hint"); const old=h.textContent;
